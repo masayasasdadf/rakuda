@@ -6,16 +6,12 @@
   <title>買取ラクダ 福岡東店｜高価買取強化中！</title>
   <style>
     *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
-
-    body {
-      background: #000;
-      display: flex;
-      justify-content: center;
-    }
+    body { background: #000; display: flex; justify-content: center; }
 
     .lp-wrap {
       width: 100%;
       max-width: 720px;
+      position: relative;
     }
 
     .lp-wrap img {
@@ -24,93 +20,31 @@
       display: block;
     }
 
-    .cta-area {
-      background: #f5f5f5;
-      padding: 16px;
-      display: flex;
-      flex-direction: column;
-      gap: 10px;
-    }
-
-    .btn-query {
-      display: flex;
-      align-items: center;
-      justify-content: center;
-      gap: 10px;
-      background: linear-gradient(135deg, #cc1111, #e02020);
-      color: #fff;
-      text-decoration: none;
-      border-radius: 50px;
-      padding: 16px 24px;
-      font-weight: 900;
-      font-size: clamp(1rem, 3.5vw, 1.2rem);
-      font-family: 'Helvetica Neue', Arial, 'Hiragino Sans', sans-serif;
-      box-shadow: 0 6px 20px rgba(180,0,0,0.4);
-    }
-
-    .btn-line {
-      display: flex;
-      align-items: center;
-      justify-content: center;
-      gap: 10px;
-      background: #27ae60;
-      color: #fff;
-      text-decoration: none;
-      border-radius: 6px;
-      padding: 14px 20px;
-      font-weight: 700;
-      font-size: clamp(0.9rem, 3vw, 1rem);
-      font-family: 'Helvetica Neue', Arial, 'Hiragino Sans', sans-serif;
-    }
-
-    .btn-tel {
-      display: flex;
-      align-items: center;
-      justify-content: center;
-      gap: 10px;
-      background: #1a2d5a;
-      color: #fff;
-      text-decoration: none;
-      border-radius: 6px;
-      padding: 14px 20px;
-      font-weight: 700;
-      font-size: clamp(0.9rem, 3vw, 1rem);
-      font-family: 'Helvetica Neue', Arial, 'Hiragino Sans', sans-serif;
-    }
-
-    .btn-row {
-      display: flex;
-      gap: 10px;
-    }
-
-    .btn-row a { flex: 1; }
-
-    .btn-sub {
-      display: block;
-      font-size: 0.65rem;
-      font-weight: 400;
-      opacity: 0.85;
-      margin-top: 2px;
+    /* 画像の上に重ねる透明ボタン */
+    .overlay-btn {
+      position: absolute;
+      left: 0;
+      width: 100%;
+      cursor: pointer;
+      /* デバッグ時は background: rgba(255,0,0,0.3); にすると位置確認できる */
     }
   </style>
 </head>
 <body>
   <div class="lp-wrap">
-    <img src="lp.jpg.png" alt="買取ラクダ 福岡東店 - 高く・ラクに・安心">
+    <img src="lp.jpg.png" alt="買取ラクダ 福岡東店">
 
-    <div class="cta-area">
-      <a href="#" class="btn-query">今すぐ無料査定を申し込む →</a>
-      <div class="btn-row">
-        <a href="https://line.me/" class="btn-line">
-          💬 LINEで無料査定
-          <span class="btn-sub">写真を送るだけ！24時間受付中</span>
-        </a>
-        <a href="tel:0120000000" class="btn-tel">
-          📞 電話で問い合わせる
-          <span class="btn-sub">9:00〜19:00（年中無休）</span>
-        </a>
-      </div>
-    </div>
+    <!-- 上の「今すぐ無料査定を申し込む」ボタン -->
+    <a href="#" class="overlay-btn" style="top: 31.5%; height: 5.5%;"></a>
+
+    <!-- 下の「今すぐ無料査定を申し込む」ボタン -->
+    <a href="#" class="overlay-btn" style="top: 87.5%; height: 4%;"></a>
+
+    <!-- LINEで無料査定ボタン（左半分） -->
+    <a href="https://line.me/" class="overlay-btn" style="top: 92.5%; height: 4%; width: 50%; left: 0;"></a>
+
+    <!-- 電話で問い合わせるボタン（右半分） -->
+    <a href="tel:0120000000" class="overlay-btn" style="top: 92.5%; height: 4%; width: 50%; left: 50%;"></a>
   </div>
 </body>
 </html>
