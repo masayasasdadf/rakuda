@@ -1,0 +1,944 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>買取ラクダ 福岡東店｜高価買取強化中！</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+JP:wght@400;500;700;900&display=swap" rel="stylesheet">
+  <style>
+    *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+
+    :root {
+      --red: #cc1111;
+      --red-dark: #a80000;
+      --navy: #1a2d5a;
+      --navy-dark: #0f1e3d;
+      --gold: #e8a800;
+      --gold-light: #ffd700;
+      --green: #27ae60;
+      --text: #222;
+      --text-light: #555;
+      --bg-gray: #f5f5f5;
+      --border: #ddd;
+    }
+
+    body {
+      font-family: 'Noto Sans JP', sans-serif;
+      color: var(--text);
+      background: #fff;
+      line-height: 1.6;
+    }
+
+    /* ============ HEADER ============ */
+    .header {
+      border: 2px solid var(--border);
+      text-align: center;
+      padding: 14px;
+      font-size: 1rem;
+      color: #888;
+      background: #fff;
+    }
+
+    /* ============ HERO ============ */
+    .hero {
+      background: linear-gradient(135deg, #e8f4ff 0%, #c8e0f8 40%, #b0cce8 100%);
+      position: relative;
+      overflow: hidden;
+      padding: 16px 16px 0;
+    }
+
+    .hero-badge-bar {
+      background: var(--red);
+      color: #fff;
+      font-weight: 700;
+      font-size: 0.85rem;
+      text-align: center;
+      padding: 6px 16px;
+      border-radius: 4px;
+      display: inline-block;
+      margin-bottom: 12px;
+    }
+
+    .hero-inner {
+      display: flex;
+      align-items: flex-start;
+      justify-content: space-between;
+      gap: 12px;
+      max-width: 700px;
+      margin: 0 auto;
+    }
+
+    .hero-text { flex: 1; }
+
+    .hero-sub {
+      font-size: 0.85rem;
+      font-weight: 700;
+      color: var(--text);
+      margin-bottom: 4px;
+    }
+
+    .hero-copy {
+      font-size: clamp(1.6rem, 5vw, 2.4rem);
+      font-weight: 900;
+      color: var(--red);
+      line-height: 1.25;
+      letter-spacing: -0.01em;
+    }
+
+    .hero-brand {
+      font-size: clamp(2rem, 7vw, 3rem);
+      font-weight: 900;
+      color: var(--navy);
+      line-height: 1.1;
+      margin-top: 4px;
+    }
+
+    .hero-shop {
+      display: inline-block;
+      background: var(--red);
+      color: #fff;
+      font-weight: 700;
+      font-size: 0.9rem;
+      padding: 4px 16px;
+      border-radius: 4px;
+      margin-top: 8px;
+    }
+
+    .hero-desc {
+      font-size: 0.9rem;
+      margin-top: 10px;
+      font-weight: 500;
+    }
+
+    .hero-desc em {
+      color: var(--red);
+      font-style: normal;
+      font-weight: 700;
+    }
+
+    .hero-no1 {
+      flex-shrink: 0;
+      background: var(--navy);
+      color: #fff;
+      border-radius: 50%;
+      width: clamp(80px, 18vw, 110px);
+      height: clamp(80px, 18vw, 110px);
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      text-align: center;
+      font-weight: 900;
+      line-height: 1.2;
+      border: 3px solid var(--gold-light);
+      box-shadow: 0 0 0 3px var(--navy);
+    }
+
+    .hero-no1 .crown { font-size: 1.4rem; }
+    .hero-no1 .area { font-size: 0.5rem; font-weight: 500; }
+    .hero-no1 .num { font-size: 1.8rem; color: var(--gold-light); line-height: 1; }
+    .hero-no1 .decl { font-size: 0.5rem; font-weight: 500; }
+    .hero-no1 .source { font-size: 0.4rem; color: #aaa; margin-top: 2px; }
+
+    .hero-car {
+      width: 100%;
+      max-width: 540px;
+      display: block;
+      margin: 12px auto 0;
+      position: relative;
+    }
+
+    .hero-car img {
+      width: 100%;
+      height: auto;
+      display: block;
+    }
+
+    /* ============ FEATURES STRIP ============ */
+    .features {
+      display: grid;
+      grid-template-columns: repeat(4, 1fr);
+      gap: 0;
+      border-top: 3px solid var(--red);
+      border-bottom: 3px solid var(--red);
+      background: #fff;
+    }
+
+    .feature-item {
+      padding: 16px 8px;
+      text-align: center;
+      border-right: 1px solid #e0e0e0;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      gap: 6px;
+    }
+
+    .feature-item:last-child { border-right: none; }
+
+    .feature-icon {
+      font-size: 1.8rem;
+      line-height: 1;
+    }
+
+    .feature-price {
+      font-size: 1.5rem;
+      font-weight: 900;
+      color: var(--red);
+      line-height: 1;
+    }
+
+    .feature-price sup { font-size: 0.7em; }
+    .feature-price sub { font-size: 0.55em; }
+
+    .feature-label {
+      font-size: 0.7rem;
+      font-weight: 700;
+      line-height: 1.3;
+    }
+
+    .feature-label em {
+      color: var(--red);
+      font-style: normal;
+      display: block;
+    }
+
+    /* ============ CTA ============ */
+    .cta-section {
+      background: #fff;
+      padding: 20px 16px 12px;
+    }
+
+    .cta-btn {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      background: linear-gradient(135deg, var(--red) 0%, #e02020 100%);
+      color: #fff;
+      text-decoration: none;
+      border-radius: 50px;
+      padding: 0 20px 0 0;
+      box-shadow: 0 6px 20px rgba(180,0,0,0.4);
+      transition: transform 0.15s, box-shadow 0.15s;
+      cursor: pointer;
+      border: none;
+      width: 100%;
+      max-width: 600px;
+      margin: 0 auto;
+    }
+
+    .cta-btn:hover { transform: translateY(-2px); box-shadow: 0 8px 28px rgba(180,0,0,0.5); }
+    .cta-btn:active { transform: translateY(0); }
+
+    .cta-badge {
+      background: var(--gold);
+      color: #fff;
+      border-radius: 50px;
+      padding: 10px 14px;
+      font-size: 0.7rem;
+      font-weight: 900;
+      text-align: center;
+      line-height: 1.3;
+      min-width: 72px;
+      margin: 6px;
+      flex-shrink: 0;
+    }
+
+    .cta-main {
+      flex: 1;
+      text-align: center;
+    }
+
+    .cta-sub-text {
+      font-size: 0.7rem;
+      opacity: 0.9;
+      margin-bottom: 2px;
+    }
+
+    .cta-text {
+      font-size: clamp(1rem, 3.5vw, 1.3rem);
+      font-weight: 900;
+      white-space: nowrap;
+    }
+
+    .cta-arrow {
+      background: rgba(255,255,255,0.25);
+      border-radius: 50%;
+      width: 36px;
+      height: 36px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-size: 1.1rem;
+      flex-shrink: 0;
+    }
+
+    .cta-security {
+      text-align: center;
+      font-size: 0.72rem;
+      color: #666;
+      margin-top: 8px;
+    }
+
+    .cta-security::before {
+      content: "🔒 ";
+    }
+
+    /* ============ PAIN POINTS ============ */
+    .section { padding: 32px 16px; }
+    .section-bg { background: var(--bg-gray); }
+
+    .section-title {
+      text-align: center;
+      font-size: clamp(1.1rem, 4vw, 1.4rem);
+      font-weight: 700;
+      margin-bottom: 20px;
+      line-height: 1.4;
+    }
+
+    .section-title em {
+      color: var(--red);
+      font-style: normal;
+      font-weight: 900;
+    }
+
+    .pain-grid {
+      display: grid;
+      grid-template-columns: repeat(2, 1fr);
+      gap: 12px;
+      max-width: 600px;
+      margin: 0 auto 16px;
+    }
+
+    .pain-card {
+      background: #fff;
+      border: 1px solid var(--border);
+      border-radius: 8px;
+      padding: 14px 10px;
+      text-align: center;
+      font-size: 0.8rem;
+      font-weight: 500;
+      line-height: 1.5;
+    }
+
+    .pain-card .pain-icon {
+      font-size: 2rem;
+      display: block;
+      margin-bottom: 6px;
+    }
+
+    .pain-resolve {
+      text-align: center;
+      font-size: 0.9rem;
+      font-weight: 700;
+      margin-top: 12px;
+    }
+
+    .pain-resolve em {
+      color: var(--red);
+      font-style: normal;
+      font-weight: 900;
+      font-size: 1rem;
+    }
+
+    /* ============ REASONS ============ */
+    .reasons {
+      background: var(--navy);
+      color: #fff;
+      padding: 28px 16px;
+    }
+
+    .reasons-title {
+      text-align: center;
+      font-size: clamp(1.1rem, 4vw, 1.3rem);
+      font-weight: 700;
+      margin-bottom: 20px;
+    }
+
+    .reasons-title em {
+      color: var(--gold-light);
+      font-style: normal;
+      font-size: clamp(1.3rem, 5vw, 1.6rem);
+      font-weight: 900;
+    }
+
+    .reasons-grid {
+      display: grid;
+      grid-template-columns: repeat(2, 1fr);
+      gap: 14px;
+      max-width: 600px;
+      margin: 0 auto;
+    }
+
+    .reason-card {
+      background: rgba(255,255,255,0.08);
+      border: 1px solid rgba(255,255,255,0.15);
+      border-radius: 10px;
+      padding: 16px 12px;
+      text-align: center;
+    }
+
+    .reason-icon { font-size: 2rem; margin-bottom: 8px; display: block; }
+
+    .reason-title {
+      font-size: 0.85rem;
+      font-weight: 700;
+      margin-bottom: 6px;
+      color: var(--gold-light);
+    }
+
+    .reason-desc {
+      font-size: 0.75rem;
+      line-height: 1.6;
+      color: rgba(255,255,255,0.85);
+    }
+
+    /* ============ FLOW ============ */
+    .flow { padding: 32px 16px; background: #fff; }
+
+    .flow-title {
+      text-align: center;
+      font-size: clamp(1.1rem, 4vw, 1.3rem);
+      font-weight: 700;
+      margin-bottom: 20px;
+    }
+
+    .flow-title em {
+      color: var(--red);
+      font-style: normal;
+      font-size: clamp(1.3rem, 5vw, 1.6rem);
+      font-weight: 900;
+    }
+
+    .flow-steps {
+      display: flex;
+      flex-direction: column;
+      gap: 0;
+      max-width: 560px;
+      margin: 0 auto;
+    }
+
+    .flow-step {
+      display: flex;
+      align-items: center;
+      gap: 12px;
+      padding: 14px 12px;
+      background: #fff;
+      border: 1px solid var(--border);
+      border-radius: 8px;
+      margin-bottom: 6px;
+      position: relative;
+    }
+
+    .flow-step:not(:last-child)::after {
+      content: "▼";
+      position: absolute;
+      bottom: -18px;
+      left: 50%;
+      transform: translateX(-50%);
+      color: var(--red);
+      font-size: 0.8rem;
+      z-index: 1;
+    }
+
+    .flow-num {
+      background: var(--red);
+      color: #fff;
+      border-radius: 50%;
+      width: 36px;
+      height: 36px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-weight: 900;
+      font-size: 1.1rem;
+      flex-shrink: 0;
+    }
+
+    .flow-icon { font-size: 1.8rem; flex-shrink: 0; }
+
+    .flow-content { flex: 1; }
+
+    .flow-step-title {
+      font-weight: 700;
+      font-size: 0.95rem;
+      margin-bottom: 2px;
+    }
+
+    .flow-step-desc {
+      font-size: 0.75rem;
+      color: var(--text-light);
+      line-height: 1.5;
+    }
+
+    .flow-note {
+      text-align: center;
+      font-size: 0.72rem;
+      color: var(--text-light);
+      margin-top: 12px;
+    }
+
+    /* ============ TRUST ============ */
+    .trust { padding: 28px 16px; background: #fff; }
+
+    .trust-title {
+      text-align: center;
+      font-size: clamp(0.95rem, 3.5vw, 1.15rem);
+      font-weight: 700;
+      margin-bottom: 16px;
+      background: var(--navy);
+      color: #fff;
+      padding: 10px;
+      border-radius: 6px;
+    }
+
+    .trust-grid {
+      display: grid;
+      grid-template-columns: repeat(2, 1fr);
+      gap: 12px;
+      max-width: 600px;
+      margin: 0 auto;
+    }
+
+    .trust-card {
+      border: 1px solid var(--border);
+      border-radius: 8px;
+      overflow: hidden;
+      text-align: center;
+    }
+
+    .trust-img {
+      width: 100%;
+      aspect-ratio: 4/3;
+      object-fit: cover;
+      background: #ddd;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-size: 2.5rem;
+    }
+
+    .trust-card-body {
+      padding: 10px 8px;
+    }
+
+    .trust-card-title {
+      font-weight: 700;
+      font-size: 0.8rem;
+      margin-bottom: 4px;
+    }
+
+    .trust-card-desc {
+      font-size: 0.72rem;
+      color: var(--text-light);
+      line-height: 1.5;
+    }
+
+    /* ============ BOTTOM CTA ============ */
+    .bottom-cta {
+      background: var(--bg-gray);
+      padding: 20px 16px 24px;
+    }
+
+    .bottom-cta-label {
+      text-align: center;
+      font-size: 0.8rem;
+      color: var(--text-light);
+      margin-bottom: 12px;
+    }
+
+    .bottom-cta-label strong { color: var(--red); }
+
+    .bottom-buttons {
+      display: flex;
+      flex-direction: column;
+      gap: 10px;
+      max-width: 480px;
+      margin: 0 auto;
+    }
+
+    .btn-line {
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      gap: 10px;
+      background: var(--green);
+      color: #fff;
+      text-decoration: none;
+      border-radius: 6px;
+      padding: 14px 20px;
+      font-weight: 700;
+      font-size: 1rem;
+      transition: opacity 0.15s;
+    }
+
+    .btn-line:hover { opacity: 0.88; }
+
+    .btn-line-sub {
+      display: block;
+      font-size: 0.65rem;
+      font-weight: 400;
+      opacity: 0.85;
+    }
+
+    .btn-tel {
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      gap: 10px;
+      background: var(--navy);
+      color: #fff;
+      text-decoration: none;
+      border-radius: 6px;
+      padding: 14px 20px;
+      font-weight: 700;
+      font-size: 1rem;
+      transition: opacity 0.15s;
+    }
+
+    .btn-tel:hover { opacity: 0.88; }
+
+    .btn-tel-sub {
+      display: block;
+      font-size: 0.65rem;
+      font-weight: 400;
+      opacity: 0.85;
+    }
+
+    /* ============ FOOTER ============ */
+    footer {
+      background: var(--navy-dark);
+      color: rgba(255,255,255,0.7);
+      font-size: 0.68rem;
+      text-align: center;
+      padding: 12px 16px;
+      display: flex;
+      flex-wrap: wrap;
+      gap: 8px;
+      justify-content: center;
+      align-items: center;
+    }
+
+    footer span { white-space: nowrap; }
+
+    /* ============ RESPONSIVE: tablet+ ============ */
+    @media (min-width: 600px) {
+      .pain-grid {
+        grid-template-columns: repeat(4, 1fr);
+      }
+
+      .reasons-grid {
+        grid-template-columns: repeat(4, 1fr);
+      }
+
+      .flow-steps {
+        display: grid;
+        grid-template-columns: repeat(5, 1fr);
+        gap: 8px;
+        align-items: start;
+      }
+
+      .flow-step {
+        flex-direction: column;
+        text-align: center;
+        padding: 16px 10px;
+        margin-bottom: 0;
+      }
+
+      .flow-step:not(:last-child)::after {
+        content: "▶";
+        bottom: auto;
+        top: 50%;
+        left: auto;
+        right: -14px;
+        transform: translateY(-50%);
+        font-size: 0.75rem;
+      }
+
+      .trust-grid {
+        grid-template-columns: repeat(4, 1fr);
+      }
+
+      .bottom-buttons {
+        flex-direction: row;
+      }
+
+      .btn-line, .btn-tel { flex: 1; }
+    }
+
+    @media (min-width: 768px) {
+      .hero-inner { max-width: 680px; margin: 0 auto; }
+      .hero-car { max-width: 480px; }
+      .features { max-width: 700px; margin: 0 auto; }
+
+      .feature-label { font-size: 0.75rem; }
+      .feature-icon { font-size: 2rem; }
+    }
+
+    /* ============ MAX WIDTH WRAPPER ============ */
+    .wrap {
+      max-width: 720px;
+      margin: 0 auto;
+    }
+
+    .hero-wrap {
+      max-width: 720px;
+      margin: 0 auto;
+    }
+  </style>
+</head>
+<body>
+
+  <!-- HEADER -->
+  <header class="header">
+    ロゴ設置スペース（仮）
+  </header>
+
+  <!-- HERO -->
+  <section class="hero">
+    <div class="hero-wrap">
+      <div style="text-align:center;">
+        <span class="hero-badge-bar">福岡東エリアで高価買取強化中！</span>
+      </div>
+      <div class="hero-inner">
+        <div class="hero-text">
+          <p class="hero-sub">福岡東エリアで車を売るなら</p>
+          <p class="hero-copy">高く・ラクに・安心</p>
+          <p class="hero-brand">買取ラクダ</p>
+          <span class="hero-shop">福岡東店（仮）</span>
+          <p class="hero-desc" style="margin-top:10px;">どんなお車も、誠実査定で<br>しっかり<em>高価買取！</em></p>
+        </div>
+        <div class="hero-no1">
+          <span class="crown">👑</span>
+          <span class="area">地域密着<br>福岡東エリア</span>
+          <span class="num">No.1</span>
+          <span class="decl">宣言</span>
+          <span class="source">※当社調べ</span>
+        </div>
+      </div>
+      <div class="hero-car">
+        <!-- Car placeholder — replace with actual image -->
+        <div style="background:linear-gradient(180deg,transparent 0%,rgba(200,225,245,0.3) 100%);height:180px;display:flex;align-items:center;justify-content:center;font-size:5rem;">🚗</div>
+      </div>
+    </div>
+  </section>
+
+  <!-- FEATURES STRIP -->
+  <div class="features wrap">
+    <div class="feature-item">
+      <span class="feature-icon">💴</span>
+      <span class="feature-price"><sup>¥</sup>0<sup style="font-size:0.45em;font-weight:700;">円</sup></span>
+      <span class="feature-label">査定・出張<em>完全無料</em></span>
+    </div>
+    <div class="feature-item">
+      <span class="feature-icon">📅</span>
+      <span class="feature-label" style="font-size:0.75rem;font-weight:700;">最短当日<br><em>スピード対応</em></span>
+    </div>
+    <div class="feature-item">
+      <span class="feature-icon">🤝</span>
+      <span class="feature-label" style="font-size:0.75rem;font-weight:700;">査定後の<em>減額なし</em></span>
+    </div>
+    <div class="feature-item">
+      <span class="feature-icon">🚛</span>
+      <span class="feature-label" style="font-size:0.75rem;font-weight:700;">事故車・不動車<em>どんな車もOK</em></span>
+    </div>
+  </div>
+
+  <!-- CTA TOP -->
+  <section class="cta-section">
+    <a href="#form" class="cta-btn">
+      <span class="cta-badge">カンタン<br>30秒で<br>入力完了！</span>
+      <span class="cta-main">
+        <span class="cta-sub-text">完全無料・査定だけでもOK！</span>
+        <span class="cta-text">今すぐ無料査定を申し込む</span>
+      </span>
+      <span class="cta-arrow">›</span>
+    </a>
+    <p class="cta-security">ご入力いただいた情報は厳重に管理します</p>
+  </section>
+
+  <!-- PAIN POINTS -->
+  <section class="section section-bg">
+    <div class="wrap">
+      <h2 class="section-title">こんな<em>お悩み</em>ありませんか？</h2>
+      <div class="pain-grid">
+        <div class="pain-card">
+          <span class="pain-icon">👩</span>
+          古い車や走行距離が多くても売れるの？
+        </div>
+        <div class="pain-card">
+          <span class="pain-icon">👓</span>
+          動かない車や事故車でも大丈夫？
+        </div>
+        <div class="pain-card">
+          <span class="pain-icon">😤</span>
+          他社でしつこい営業や査定後の減額をされた…
+        </div>
+        <div class="pain-card">
+          <span class="pain-icon">🤔</span>
+          まずは相場だけ知りたい
+        </div>
+      </div>
+      <p class="pain-resolve">買取ラクダ福岡東店なら、<em>すべて解決できます！</em></p>
+    </div>
+  </section>
+
+  <!-- REASONS -->
+  <section class="reasons">
+    <div class="wrap">
+      <h2 class="reasons-title">選ばれる<em>4</em>つの理由</h2>
+      <div class="reasons-grid">
+        <div class="reason-card">
+          <span class="reason-icon">🎯</span>
+          <p class="reason-title">高価買取の実現</p>
+          <p class="reason-desc">独自の販売ルートと相場データで、どこよりも高く買います。</p>
+        </div>
+        <div class="reason-card">
+          <span class="reason-icon">❤️</span>
+          <p class="reason-title">安心の誠実対応</p>
+          <p class="reason-desc">査定後の減額なし。強引な営業も一切いたしません。</p>
+        </div>
+        <div class="reason-card">
+          <span class="reason-icon">🚀</span>
+          <p class="reason-title">スピード対応</p>
+          <p class="reason-desc">最短当日で査定・引取り。お忙しい方にもスピーディーに対応。</p>
+        </div>
+        <div class="reason-card">
+          <span class="reason-icon">📋</span>
+          <p class="reason-title">手続きもサポート</p>
+          <p class="reason-desc">名義変更などの面倒な手続きもすべてお任せください。</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- FLOW -->
+  <section class="flow">
+    <div class="wrap">
+      <h2 class="flow-title">買取の流れ（カンタン<em>5</em>ステップ）</h2>
+      <div class="flow-steps">
+        <div class="flow-step">
+          <span class="flow-num">1</span>
+          <span class="flow-icon">📞</span>
+          <div class="flow-content">
+            <p class="flow-step-title">申込み</p>
+            <p class="flow-step-desc">電話・LINE・フォームからお気軽にご連絡</p>
+          </div>
+        </div>
+        <div class="flow-step">
+          <span class="flow-num">2</span>
+          <span class="flow-icon">📋</span>
+          <div class="flow-content">
+            <p class="flow-step-title">査定</p>
+            <p class="flow-step-desc">ご希望の日時に出張査定（無料）</p>
+          </div>
+        </div>
+        <div class="flow-step">
+          <span class="flow-num">3</span>
+          <span class="flow-icon">💴</span>
+          <div class="flow-content">
+            <p class="flow-step-title">金額提示</p>
+            <p class="flow-step-desc">その場で査定額をご提示します</p>
+          </div>
+        </div>
+        <div class="flow-step">
+          <span class="flow-num">4</span>
+          <span class="flow-icon">🚗</span>
+          <div class="flow-content">
+            <p class="flow-step-title">お引き取り</p>
+            <p class="flow-step-desc">ご成約後、すぐにお車をお引き取り</p>
+          </div>
+        </div>
+        <div class="flow-step">
+          <span class="flow-num">5</span>
+          <span class="flow-icon">🏦</span>
+          <div class="flow-content">
+            <p class="flow-step-title">ご入金</p>
+            <p class="flow-step-desc">最短当日〜翌営業日にご入金します</p>
+          </div>
+        </div>
+      </div>
+      <p class="flow-note">※車検証・自賠責保険証・印鑑（認印）をご用意ください。</p>
+    </div>
+  </section>
+
+  <!-- TRUST -->
+  <section class="trust">
+    <div class="wrap">
+      <h2 class="trust-title">地域の皆さまに安心して選ばれています</h2>
+      <div class="trust-grid">
+        <div class="trust-card">
+          <div class="trust-img">🏙️</div>
+          <div class="trust-card-body">
+            <p class="trust-card-title">福岡東エリア密着</p>
+            <p class="trust-card-desc">地域を知り尽くしたスタッフが丁寧に対応。</p>
+          </div>
+        </div>
+        <div class="trust-card">
+          <div class="trust-img">💬</div>
+          <div class="trust-card-body">
+            <p class="trust-card-title">丁寧でわかりやすい説明</p>
+            <p class="trust-card-desc">初めての方も安心してご利用いただけます。</p>
+          </div>
+        </div>
+        <div class="trust-card">
+          <div class="trust-img">🚫</div>
+          <div class="trust-card-body">
+            <p class="trust-card-title">強引な営業は一切なし</p>
+            <p class="trust-card-desc">ご納得いただける金額でのご成約を大切にしています。</p>
+          </div>
+        </div>
+        <div class="trust-card">
+          <div class="trust-img">⭐</div>
+          <div class="trust-card-body">
+            <p class="trust-card-title">リピーター・紹介多数</p>
+            <p class="trust-card-desc">多くのお客様にご満足いただき、ご紹介も増加中。</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- BOTTOM CTA -->
+  <section class="bottom-cta" id="form">
+    <div class="wrap">
+      <p class="bottom-cta-label">査定は無料！まずはお気軽にご相談ください</p>
+      <!-- Repeat main CTA -->
+      <a href="#" class="cta-btn" style="margin-bottom:14px;display:flex;">
+        <span class="cta-badge">カンタン<br>30秒で<br>入力完了！</span>
+        <span class="cta-main">
+          <span class="cta-sub-text">完全無料・査定だけでもOK！</span>
+          <span class="cta-text">今すぐ無料査定を申し込む</span>
+        </span>
+        <span class="cta-arrow">›</span>
+      </a>
+      <div class="bottom-buttons">
+        <a href="https://line.me/" class="btn-line">
+          <span style="font-size:1.4rem;">💬</span>
+          <span>
+            LINEで無料査定
+            <span class="btn-line-sub">写真を送るだけ！24時間受付中</span>
+          </span>
+        </a>
+        <a href="tel:0120000000" class="btn-tel">
+          <span style="font-size:1.4rem;">📞</span>
+          <span>
+            電話で問い合わせる
+            <span class="btn-tel-sub">受付時間 9:00〜19:00（年中無休）</span>
+          </span>
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer>
+    <span>🔒 プライバシー厳守（秘）</span>
+    <span>✅ しつこい営業会 第000000号</span>
+    <span>🔑 キャンセルも無料</span>
+  </footer>
+
+</body>
+</html>
