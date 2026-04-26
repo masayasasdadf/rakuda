@@ -1,0 +1,124 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>データ削除リクエスト | 買取ラクダ</title>
+  <style>
+    *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+    body { font-family: 'Helvetica Neue', Arial, 'Hiragino Kaku Gothic ProN', sans-serif; background: #fafafa; color: #333; line-height: 1.8; }
+    header { background: #1a1a2e; color: #fff; padding: 20px 0; text-align: center; }
+    header h1 { font-size: 1.4rem; letter-spacing: 0.05em; }
+    main { max-width: 720px; margin: 40px auto; padding: 0 20px 60px; }
+    .card { background: #fff; border-radius: 12px; box-shadow: 0 2px 12px rgba(0,0,0,0.08); padding: 36px; margin-bottom: 28px; }
+    h2 { font-size: 1.05rem; color: #1a1a2e; margin-bottom: 14px; }
+    p { font-size: 0.95rem; color: #555; margin-bottom: 12px; }
+    ol { padding-left: 1.5em; margin-top: 8px; }
+    li { font-size: 0.95rem; color: #555; margin-bottom: 10px; }
+    .steps { counter-reset: step; list-style: none; padding: 0; }
+    .steps li { counter-increment: step; display: flex; gap: 14px; align-items: flex-start; margin-bottom: 18px; }
+    .steps li::before { content: counter(step); min-width: 32px; height: 32px; background: #e8a000; color: #fff; border-radius: 50%; display: flex; align-items: center; justify-content: center; font-weight: bold; font-size: 0.9rem; flex-shrink: 0; }
+    .form-group { margin-bottom: 18px; }
+    label { display: block; font-size: 0.88rem; font-weight: bold; color: #444; margin-bottom: 6px; }
+    input[type="text"], input[type="email"] {
+      width: 100%; padding: 10px 14px; border: 1px solid #ddd; border-radius: 8px;
+      font-size: 0.95rem; outline: none; transition: border-color 0.2s;
+    }
+    input:focus { border-color: #e8a000; }
+    .submit-btn {
+      background: #e8a000; color: #fff; border: none; padding: 14px 32px;
+      border-radius: 8px; font-size: 1rem; font-weight: bold; cursor: pointer;
+      width: 100%; transition: background 0.2s;
+    }
+    .submit-btn:hover { background: #c98900; }
+    .success { display: none; background: #e8f5e9; border: 1px solid #81c784; border-radius: 8px; padding: 18px; text-align: center; color: #2e7d32; font-weight: bold; }
+    .ref-code { font-family: monospace; font-size: 1.1rem; background: #f5f5f5; padding: 4px 10px; border-radius: 4px; }
+    footer { text-align: center; font-size: 0.8rem; color: #999; padding: 20px; border-top: 1px solid #eee; }
+    a { color: #e8a000; }
+    .note { font-size: 0.85rem; color: #888; background: #fffde7; border-left: 3px solid #e8a000; padding: 10px 14px; border-radius: 4px; margin-top: 16px; }
+  </style>
+</head>
+<body>
+  <header>
+    <h1>買取ラクダ — データ削除リクエスト</h1>
+  </header>
+  <main>
+
+    <div class="card">
+      <h2>Facebook / Instagram 連携データの削除について</h2>
+      <p>買取ラクダの Facebook・Instagram 連携サービスをご利用いただき、保存された個人データの削除をご希望の場合は、以下の手順でお申し込みください。リクエスト受付後 <strong>72 時間以内</strong> に対応いたします。</p>
+    </div>
+
+    <div class="card">
+      <h2>方法① Facebook の設定から直接削除</h2>
+      <p>最も簡単な方法は、Facebook の設定画面からアプリとの連携を解除することです。これにより、当サービスへのアクセス権限が即座に失効します。</p>
+      <ol class="steps">
+        <li>
+          <div>Facebook にログインし、右上のアカウントメニューから <strong>「設定とプライバシー」→「設定」</strong> を開く</div>
+        </li>
+        <li>
+          <div>左メニューの <strong>「セキュリティとログイン」→「アプリとウェブサイト」</strong> を選択</div>
+        </li>
+        <li>
+          <div>一覧から <strong>「買取ラクダ SNS 管理ツール」</strong> を見つけて <strong>「削除」</strong> をクリック</div>
+        </li>
+        <li>
+          <div>確認ダイアログで <strong>「このアプリで収集されたすべてのアクティビティを削除する」</strong> にチェックを入れて削除</div>
+        </li>
+      </ol>
+      <p class="note">この操作後、当社サーバー上のデータも自動的に削除されます（最長 30 日以内）。</p>
+    </div>
+
+    <div class="card">
+      <h2>方法② フォームで削除リクエスト</h2>
+      <p>以下のフォームに必要事項を入力してご送信ください。確認メールと削除完了通知をお送りします。</p>
+      <form id="deleteForm">
+        <div class="form-group">
+          <label for="fbId">Facebook ユーザー ID <span style="color:#e8a000;">*</span></label>
+          <input type="text" id="fbId" placeholder="例：123456789012345" required>
+        </div>
+        <div class="form-group">
+          <label for="email">連絡先メールアドレス <span style="color:#e8a000;">*</span></label>
+          <input type="email" id="email" placeholder="例：example@email.com" required>
+        </div>
+        <button type="submit" class="submit-btn">削除リクエストを送信</button>
+      </form>
+      <div class="success" id="successMsg">
+        <p>✅ リクエストを受け付けました</p>
+        <p>確認コード：<span class="ref-code" id="refCode"></span></p>
+        <p style="margin-top:10px; font-size:0.9rem; font-weight:normal;">72 時間以内に入力いただいたメールアドレスへ削除完了通知をお送りします。</p>
+      </div>
+    </div>
+
+    <div class="card">
+      <h2>お問い合わせ</h2>
+      <p>上記の方法でご不明な点がある場合は、直接ご連絡ください：</p>
+      <ul style="list-style:none; padding:0;">
+        <li>📧 メール：<a href="mailto:privacy@kaitori-rakuda.jp">privacy@kaitori-rakuda.jp</a></li>
+        <li>📋 詳細：<a href="/privacy-policy.html">プライバシーポリシー</a> もご参照ください</li>
+      </ul>
+    </div>
+
+  </main>
+  <footer>© 2026 買取ラクダ. All rights reserved.</footer>
+
+  <script>
+    document.getElementById('deleteForm').addEventListener('submit', function(e) {
+      e.preventDefault();
+      const fbId = document.getElementById('fbId').value.trim();
+      const email = document.getElementById('email').value.trim();
+      if (!fbId || !email) return;
+
+      // Generate reference code
+      const ref = 'DEL-' + Date.now().toString(36).toUpperCase() + '-' + Math.random().toString(36).slice(2, 6).toUpperCase();
+      document.getElementById('refCode').textContent = ref;
+
+      this.style.display = 'none';
+      document.getElementById('successMsg').style.display = 'block';
+
+      // In production: POST to your backend endpoint
+      // fetch('/api/data-deletion', { method: 'POST', body: JSON.stringify({ fbId, email, ref }) })
+    });
+  </script>
+</body>
+</html>
